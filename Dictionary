@@ -1,0 +1,8 @@
+student = {
+    "name": "Bhuvana",
+    "age": 20,
+    "branch": "CME"
+}
+
+print(student)
+print(student["name"])
